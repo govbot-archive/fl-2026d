@@ -1,0 +1,257 @@
+{
+  "legislative_session": "2026D",
+  "identifier": "SB 2D",
+  "title": "Artificial Intelligence Bill of Rights",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "and solicitations",
+    "domestic relations",
+    "k",
+    "public business"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Artificial Intelligence Bill of Rights;  Prohibiting a governmental entity from extending or renewing a contract with specified entities, beginning on a specified date; prohibiting a local governmental entity from taking certain actions relating to contracting with an entity to provide artificial intelligence technology, software, or products unless certain requirements are met, beginning on a specified date; prohibiting a governmental entity from entering into a contract with an entity for artificial intelligence technology, software, or products under certain circumstances; requiring companion chatbot platforms to prohibit a minor from becoming or being an account holder unless the minor\u2019s parent or guardian consents; requiring bot operators to periodically provide a certain notification to a user, etc."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-fl-2026d-sb2d"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2026-04-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Referred to Rules",
+      "date": "2026-04-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "On Committee agenda-- Rules, 04/28/26, 2:00 pm, 110 Senate Building",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Introduced",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Withdrawn from Rules",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "withdrawal"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Placed on Calendar, on 2nd reading",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Read 2nd time",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Read 3rd time",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Passed; YEAS 37 NAYS 1",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "In Messages",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Referred to Information Technology Budget & Policy Subcommittee",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Now in Information Technology Budget & Policy Subcommittee",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "1st Reading (Original Filed Version)",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing",
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Died in Information Technology Budget & Policy Subcommittee",
+      "date": "2026-04-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Brodeur",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Brodeur\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "S 2D Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026D/2D/BillText/Filed/HTML",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026D/2D/BillText/Filed/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Bill Analysis -- Rules (Pre-Meeting) (4/24/2026 11:45 AM)",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026D/2D/Analyses/2026s00002D.pre.rc.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [
+    {
+      "publication": "Florida Statues",
+      "citation": "287.138",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/287.138"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flsenate.gov/Session/Bill/2026D/2D/ByCategory",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:20:14Z"
+  }
+}

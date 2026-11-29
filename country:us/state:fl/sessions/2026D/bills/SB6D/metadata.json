@@ -1,0 +1,192 @@
+{
+  "legislative_session": "2026D",
+  "identifier": "SB 6D",
+  "title": "Medical Freedom",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "k",
+    "public health",
+    "regulation of professions and occupations"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Medical Freedom;  Citing this act as the \"Medical Freedom Act\"; repealing a provison relating to the future repeal of the definition of the term \u201cmessenger ribonucleic acid vaccine\u201d; prohibiting a vaccine manufacturer from offering or paying, and a health care practitioner from receiving, specified financial incentives for the administration of a vaccine; requiring certain health care practitioners and paramedics to, before administering one or more vaccines to a minor child, provide the parent or legal guardian with specified materials; providing that specified amendments made by the act to s. 456.0575, F.S., take effect on a specified date or within a specified timeframe after the Board of Medicine and the Board of Osteopathic Medicine adopt certain materials by joint rule, whichever occurs later, etc."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-fl-2026d-sb6d"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2026-04-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Referred to Rules",
+      "date": "2026-04-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "On Committee agenda-- Rules, 04/28/26, 2:00 pm, 110 Senate Building --Temporarily Postponed",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Introduced",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    },
+    {
+      "description": "Died in Rules",
+      "date": "2026-04-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T10:20:14Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Yarborough",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Yarborough\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "S 6D Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026D/6D/BillText/Filed/HTML",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026D/6D/BillText/Filed/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Bill Analysis -- Rules (Pre-Meeting) (4/24/2026 11:45 AM)",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026D/6D/Analyses/2026s00006D.pre.rc.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "278732 - Amendment to S 6D Filed",
+      "links": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026D/6/Amendment/278732/HTML",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://flsenate.gov/Session/Bill/2026D/6/Amendment/278732/PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [
+    {
+      "publication": "Florida Statues",
+      "citation": "381.00315",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/381.00315"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "456.054",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/456.054"
+    },
+    {
+      "publication": "Florida Statues",
+      "citation": "456.0575",
+      "citation_type": "proposed",
+      "effective": null,
+      "expires": null,
+      "url": "https://flsenate.gov/laws/statutes/2025/456.0575"
+    },
+    {
+      "publication": "Florida Chapter Law",
+      "citation": "2023-43",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": "http://laws.flrules.org/2023/43"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://flsenate.gov/Session/Bill/2026D/6D/ByCategory",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:fl/government",
+    "name": "Florida",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:fl"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T10:20:14Z"
+  }
+}
